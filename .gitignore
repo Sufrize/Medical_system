@@ -1,0 +1,15 @@
+*.db
+*.sqlite
+*.sqlite3
+
+# Временные файлы Python
+__pycache__/
+*.pyc
+
+# Настройки IDE
+.vscode/
+.idea/
+
+# Виртуальное окружение
+venv/
+env/

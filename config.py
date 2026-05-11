@@ -1,0 +1,1 @@
+DB_NAME = "medical_sys.db"
